@@ -1,0 +1,6 @@
+{
+  "name": "Directorio de Talento",
+  "description": "Una aplicación web de directorio de talento y servicios profesionales, con opción de filtrado, búsqueda y modo oscuro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
